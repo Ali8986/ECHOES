@@ -1,0 +1,48 @@
+export const EVIDENCE = {
+  transmissionLog: {
+    id: 'transmission-log',
+    title: 'WNDR Transmission Log',
+    number: 'EV-001',
+    timestamp: 'NOV 18 · 23:17',
+    detail: 'Licensed broadcast frequency: 88.4 MHz. At 23:17, the auxiliary signal began. The normal transmission log ends before the final recording.',
+  },
+  calibrationChart: {
+    id: 'calibration-chart',
+    title: 'Frequency Calibration Chart',
+    number: 'EV-002',
+    timestamp: 'STATION ARCHIVE',
+    detail: 'Emergency relay offset: +0.6 MHz from the licensed carrier. The chart references the station’s backup transmission system.',
+  },
+  recoveredRecording: {
+    id: 'recovered-recording',
+    title: 'Recovered Eleven-Second Signal',
+    number: 'EV-003',
+    timestamp: '23:19:42 — 23:19:53',
+    detail: 'Three ascending tones, followed by a brief spoken fragment: “I chose when the signal went dark.” The timing and deliberate tone pattern suggest an intentional transmission.',
+  },
+  maraNotebook: { id:'mara-notebook', title:'Mara’s Personal Notebook', number:'EV-004', timestamp:'JUL 3, 2001', detail:'A final-page entry describes a “three-tone departure” and includes the encoded phrase KRUWKSRLQW. The margin note instructs: shift back three.' },
+  maraLetter: { id:'mara-letter', title:'Mara’s Unsent Letter', number:'EV-005', timestamp:'NOV 17, 2001', detail:'Mara asks Elias to conceal the exact timing of her departure so the town may not turn private grief into spectacle.' },
+  lighthousePhoto: { id:'lighthouse-photo', title:'Northpoint Lighthouse Photograph', number:'EV-006', timestamp:'BACK OF PRINT · 1998', detail:'Mara and Elias stand beside Northpoint Lighthouse. The service hatch and backup aerial are visible.' },
+  maraCalendar: { id:'mara-calendar', title:'Mara’s Departure Calendar', number:'EV-007', timestamp:'NOVEMBER 2001', detail:'November 18 is marked “signal, then leave.” The lighthouse symbol appears beside the entry.' },
+  hiddenCompartment: { id:'hidden-compartment', title:'Hidden Compartment Key Fragment', number:'EV-008', timestamp:'APARTMENT · HIDDEN DRAWER', detail:'A brass tag reads NORTHPOINT. It confirms Mara’s destination and that the apartment clue was prepared intentionally.' },
+  northpointDirection: { id:'northpoint-direction', title:'Decoded Northpoint Direction', number:'EV-009', timestamp:'CIPHER SOLVED', detail:'Decoding the notebook entry reveals NORTHPOINT. It directs the investigation to the lighthouse backup station.' },
+  lighthouseMaintenance: { id:'lighthouse-maintenance', title:'Northpoint Maintenance Record', number:'EV-010', timestamp:'NOV 18, 2001', detail:'The backup relay was tested between 23:15 and 23:21. The record links the lighthouse to Mara’s final broadcast.' },
+  backupTransmission: { id:'backup-transmission', title:'Backup Transmission Evidence', number:'EV-011', timestamp:'23:19:42', detail:'Northpoint’s relay reconstructed the three ascending tones at 89.0 MHz, confirming the eleven-second transmission originated from the lighthouse.' },
+  lighthouseRecord: { id:'lighthouse-record', title:'Keeper’s Signal Record', number:'EV-012', timestamp:'NORTHPOINT LOG', detail:'Ruth Calder recorded Elias Vale activating the relay, with Mara scheduled to depart privately after the signal.' },
+}
+
+export const OBJECTIVES = [
+  { id: 'inspect-log', label: 'Inspect the transmission log', clue: 'transmissionLog' },
+  { id: 'inspect-chart', label: 'Inspect the calibration chart', clue: 'calibrationChart' },
+  { id: 'recover-frequency', label: 'Recover the auxiliary frequency', clue: null },
+  { id: 'inspect-recording', label: 'Listen to or inspect the recovered recording', clue: 'recoveredRecording' },
+  { id: 'unlock-apartment', label: 'Enter Mara’s apartment', clue: null },
+  { id: 'discover-apartment', label: 'Discover Mara’s prepared evidence', clue: null },
+  { id: 'decode-notebook', label: 'Decode Mara’s notebook', clue: null },
+  { id: 'speak-with-elias', label: 'Speak with Elias Vale', clue: null },
+  { id: 'speak-with-ruth', label: 'Speak with Ruth Calder', clue: null },
+  { id: 'reconstruct-signal', label: 'Reconstruct the lighthouse signal', clue: null },
+  { id: 'complete-deductions', label: 'Complete the required deductions', clue: null },
+  { id: 'choose-ending', label: 'Choose how to present the truth', clue: null },
+  { id: 'complete-report', label: 'Complete the final report', clue: null },
+]
